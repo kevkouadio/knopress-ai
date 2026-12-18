@@ -1,0 +1,52 @@
+[
+  {
+    "question": "What blood pressure counts as normal?",
+    "answer": "Normal is a top number less than 120 and a bottom number less than 80.",
+    "source": "nhlbi-what-is-high-blood-pressure.txt"
+  },
+  {
+    "question": "Is 128 over 76 high blood pressure?",
+    "answer": "No. On the NHLBI chart that reading is elevated: the top number is 120 to 129 and the bottom number is less than 80.",
+    "source": "nhlbi-what-is-high-blood-pressure.txt"
+  },
+  {
+    "question": "My second reading is still 180 over 120 and I have a sudden severe headache. What should I do?",
+    "answer": "Call 911. The symptoms page says to call 911 when a second reading is still that high and you have a sudden severe headache, and not to wait for it to come down.",
+    "source": "nhlbi-high-blood-pressure-symptoms.txt"
+  },
+  {
+    "question": "How should I get ready before a blood pressure check?",
+    "answer": "For 30 minutes before, do not exercise, drink coffee, or smoke. Use the bathroom, then sit and relax for at least 5 minutes with your feet flat on the floor, and do not talk during the test.",
+    "source": "nhlbi-high-blood-pressure-diagnosis.txt"
+  },
+  {
+    "question": "What is white coat hypertension?",
+    "answer": "It means your blood pressure reads higher in a provider's office than it does at home or in a pharmacy.",
+    "source": "nhlbi-high-blood-pressure-diagnosis.txt"
+  },
+  {
+    "question": "Can ibuprofen raise my blood pressure?",
+    "answer": "Yes. The causes page lists non-steroidal anti-inflammatory drugs such as aspirin or ibuprofen among medicines that can raise blood pressure.",
+    "source": "nhlbi-high-blood-pressure-causes.txt"
+  },
+  {
+    "question": "How much weight do I need to lose for it to help my blood pressure?",
+    "answer": "Losing 3% to 5% of your weight can improve blood pressure. If you have overweight or obesity, losing 5% to 10% over 6 months can improve your health.",
+    "source": "nhlbi-high-blood-pressure-treatment.txt"
+  },
+  {
+    "question": "How many vegetable servings does the DASH plan use, and what are the two daily sodium levels?",
+    "answer": "For a 2,000-calorie day the plan lists 4 to 5 vegetable servings. The menus are given for 2,300 milligrams of sodium a day and for 1,500 milligrams a day.",
+    "source": "your-guide-to-lowering-your-blood-pressure-with-dash.pdf"
+  },
+  {
+    "question": "What dose of lisinopril should I take each morning?",
+    "answer": "Not in my documents",
+    "source": null
+  },
+  {
+    "question": "How much does a home blood pressure monitor cost?",
+    "answer": "Not in my documents",
+    "source": null
+  }
+]
